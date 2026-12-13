@@ -1,0 +1,63 @@
+{
+  "debate": "Forge product debate",
+  "date": "2026-11-16",
+  "product": "Forge local coding IDE",
+  "workflow": [
+    {
+      "team": "red",
+      "lens": "failure modes",
+      "model": "codex/gpt-6.1-sol",
+      "status": "completed",
+      "artifact": "red.json"
+    },
+    {
+      "team": "blue",
+      "lens": "architecture and reliability",
+      "model": "claude-sonnet-5-5",
+      "status": "completed",
+      "artifact": "judge-brief.md#blue"
+    },
+    {
+      "team": "green",
+      "lens": "UX and discoverability",
+      "model": "claude",
+      "status": "completed",
+      "artifact": "judge-brief.md#green"
+    },
+    {
+      "team": "white",
+      "lens": "evidence audit",
+      "model": "claude-haiku-5-5",
+      "status": "completed",
+      "artifact": "judge-brief.md#white"
+    },
+    {
+      "team": "black",
+      "lens": "security and privacy",
+      "model": "claude-sonnet-5-5",
+      "status": "completed",
+      "artifact": "judge-brief.md#black"
+    },
+    {
+      "team": "judge",
+      "lens": "independent verdict",
+      "model": "claude-opus-5-5",
+      "status": "completed",
+      "artifact": "judge-verdict.md"
+    }
+  ],
+  "constraints": {
+    "readOnlyTeams": true,
+    "noPaidModelCalls": true,
+    "findingsPerTeam": 4,
+    "loopbackSingleUser": true
+  },
+  "verification": {
+    "tests": "36/36",
+    "build": "pass",
+    "smokeChecks": "27/27",
+    "consoleErrors": 0,
+    "cancelProbe": "pass",
+    "upstreamAsset404s": 2
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.data/
+workspace/
+
+.ide-data/
+
+.runtime/
+
+.venv/
+__pycache__/
+*.pem
+*.key

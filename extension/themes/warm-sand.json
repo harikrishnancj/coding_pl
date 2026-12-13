@@ -1,0 +1,129 @@
+{
+  "name": "REZE \u00b7 Warm Sand",
+  "type": "light",
+  "colors": {
+    "editor.background": "#f6f0e5",
+    "editor.foreground": "#40382f",
+    "sideBar.background": "#f6f0e5",
+    "sideBar.foreground": "#40382f",
+    "activityBar.background": "#f6f0e5",
+    "activityBar.foreground": "#40382f",
+    "statusBar.background": "#f6f0e5",
+    "statusBar.foreground": "#40382f",
+    "titleBar.active.background": "#f6f0e5",
+    "titleBar.active.foreground": "#40382f",
+    "panel.background": "#f6f0e5",
+    "panel.foreground": "#40382f",
+    "editorWidget.background": "#f6f0e5",
+    "editorWidget.foreground": "#40382f",
+    "input.background": "#f6f0e5",
+    "input.foreground": "#40382f",
+    "dropdown.background": "#f6f0e5",
+    "dropdown.foreground": "#40382f",
+    "tab.active.background": "#f6f0e5",
+    "tab.active.foreground": "#40382f",
+    "breadcrumb.background": "#f6f0e5",
+    "breadcrumb.foreground": "#40382f",
+    "menu.background": "#f6f0e5",
+    "menu.foreground": "#40382f",
+    "quickInput.background": "#f6f0e5",
+    "quickInput.foreground": "#40382f",
+    "list.background": "#f6f0e5",
+    "list.foreground": "#40382f",
+    "foreground": "#40382f",
+    "descriptionForeground": "#40382fcc",
+    "focusBorder": "#85512d",
+    "panel.border": "#40382f30",
+    "widget.border": "#40382f40",
+    "input.border": "#40382f35",
+    "editorGroupHeader.tabsBackground": "#f6f0e5",
+    "tab.inactiveBackground": "#f6f0e5",
+    "tab.inactiveForeground": "#40382fbb",
+    "tab.activeBorderTop": "#85512d",
+    "button.background": "#85512d",
+    "button.foreground": "#f6f0e5",
+    "button.hoverBackground": "#85512ddd",
+    "button.secondaryBackground": "#40382f20",
+    "button.secondaryForeground": "#40382f",
+    "editor.selectionBackground": "#85512d40",
+    "editor.inactiveSelectionBackground": "#85512d25",
+    "editor.lineHighlightBackground": "#40382f09",
+    "editorLineNumber.foreground": "#40382f88",
+    "editorCursor.foreground": "#85512d",
+    "list.activeSelectionBackground": "#85512d35",
+    "list.activeSelectionForeground": "#40382f",
+    "list.hoverBackground": "#40382f12",
+    "textCodeBlock.background": "#40382f0a",
+    "badge.background": "#85512d30",
+    "badge.foreground": "#40382f",
+    "progressBar.background": "#85512d",
+    "terminal.background": "#f6f0e5",
+    "terminal.foreground": "#40382f",
+    "terminal.ansiGreen": "#48683e",
+    "terminal.ansiRed": "#8a4568",
+    "terminal.ansiBlue": "#85512d",
+    "terminal.ansiYellow": "#48683e",
+    "terminal.ansiMagenta": "#8a4568",
+    "terminal.ansiCyan": "#85512d",
+    "diffEditor.insertedTextBackground": "#48683e28",
+    "diffEditor.removedTextBackground": "#8a456828",
+    "editorError.foreground": "#8a4568",
+    "editorWarning.foreground": "#48683e"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#40382faa",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#85512d"
+      }
+    },
+    {
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "#48683e"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#8a4568"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#85512d"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#48683e"
+      }
+    }
+  ],
+  "semanticHighlighting": true
+}

@@ -1,0 +1,96 @@
+{
+  "capturedAt": "2026-11-16",
+  "source": "User-supplied T3 live orchestrator_capabilities, searched by family to avoid truncation; snapshot, not automatic sync",
+  "claude-code": [
+    {
+      "slug": "claude-opus-5-5",
+      "name": "Claude Opus 5.5"
+    },
+    {
+      "slug": "claude-opus-5",
+      "name": "Claude Opus 5"
+    },
+    {
+      "slug": "claude-opus-4-8",
+      "name": "Claude Opus 4.8"
+    },
+    {
+      "slug": "claude-opus-4-7",
+      "name": "Claude Opus 4.7"
+    },
+    {
+      "slug": "claude-opus-4-6",
+      "name": "Claude Opus 4.6"
+    },
+    {
+      "slug": "claude-opus-4-5",
+      "name": "Claude Opus 4.5"
+    },
+    {
+      "slug": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5"
+    },
+    {
+      "slug": "claude-sonnet-5",
+      "name": "Claude Sonnet 5"
+    },
+    {
+      "slug": "claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6"
+    },
+    {
+      "slug": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5"
+    },
+    {
+      "slug": "claude-haiku-4-5",
+      "name": "Claude Haiku 4.5"
+    },
+    {
+      "slug": "claude-fable-5-2",
+      "name": "Claude Fable 5.2"
+    },
+    {
+      "slug": "claude-fable-5-1",
+      "name": "Claude Fable 5.1"
+    },
+    {
+      "slug": "claude-fable-5",
+      "name": "Claude Fable 5"
+    }
+  ],
+  "codex": [
+    {
+      "slug": "gpt-6.1-sol",
+      "name": "gpt-6.1-sol"
+    },
+    {
+      "slug": "gpt-6-astra",
+      "name": "gpt-6-astra"
+    },
+    {
+      "slug": "gpt-6.1-terra",
+      "name": "GPT-6.1 Terra"
+    },
+    {
+      "slug": "gpt-6-sol",
+      "name": "gpt-6-sol"
+    },
+    {
+      "slug": "gpt-6-luna",
+      "name": "gpt-6-luna"
+    },
+    {
+      "slug": "gpt-5.6-sol",
+      "name": "gpt-5.6-sol"
+    },
+    {
+      "slug": "gpt-5.6-terra",
+      "name": "gpt-5.6-terra"
+    },
+    {
+      "slug": "gpt-5.6-luna",
+      "name": "gpt-5.6-luna"
+    }
+  ]
+}

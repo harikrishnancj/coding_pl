@@ -1,0 +1,206 @@
+{
+  "name": "forge-assistant",
+  "displayName": "REZE Assistant",
+  "description": "Persistent multi-provider coding assistance, reviewed edits and project skills.",
+  "version": "0.2.0",
+  "publisher": "forge",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "main": "./extension.cjs",
+  "activationEvents": [
+    "onStartupFinished",
+    "onView:forge.chatView"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "secondarySidebar": [
+        {
+          "id": "forge-chat-view",
+          "title": "REZE Chat",
+          "icon": "media/sparkle.svg"
+        }
+      ]
+    },
+    "views": {
+      "forge-chat-view": [
+        {
+          "type": "webview",
+          "id": "forge.chatView",
+          "name": "REZE Chat"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "forge.openAssistant",
+        "title": "REZE: Open Assistant in Editor"
+      },
+      {
+        "command": "forge.focusChat",
+        "title": "REZE: Open REZE Chat",
+        "icon": "$(sparkle)"
+      },
+      {
+        "command": "forge.configureProvider",
+        "title": "REZE: Configure Provider"
+      },
+      {
+        "command": "forge.chooseTheme",
+        "title": "REZE: Choose Theme",
+        "shortTitle": "Themes"
+      },
+      {
+        "command": "forge.welcome",
+        "title": "REZE: Welcome"
+      }
+    ],
+    "configuration": {
+      "title": "REZE",
+      "properties": {
+        "forge.serverUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:3001",
+          "description": "Local REZE backend URL"
+        }
+      }
+    },
+    "menus": {
+      "editor/title": [
+        {
+          "command": "forge.focusChat",
+          "group": "navigation"
+        }
+      ],
+      "reze/titleBar": [
+        {
+          "command": "forge.chooseTheme",
+          "group": "navigation",
+          "order": 1
+        }
+      ]
+    },
+    "themes": [
+      {
+        "label": "REZE \u00b7 Midnight Bloom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-bloom.json"
+      },
+      {
+        "label": "REZE \u00b7 Bombshell Violet",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bombshell-violet.json"
+      },
+      {
+        "label": "REZE \u00b7 Caf\u00e9 After Rain",
+        "uiTheme": "vs-dark",
+        "path": "./themes/caf\u00e9-after-rain.json"
+      },
+      {
+        "label": "REZE \u00b7 Moonlit Lilac",
+        "uiTheme": "vs",
+        "path": "./themes/moonlit-lilac.json"
+      },
+      {
+        "label": "REZE \u00b7 Neon Tokyo",
+        "uiTheme": "vs-dark",
+        "path": "./themes/neon-tokyo.json"
+      },
+      {
+        "label": "REZE \u00b7 Night City",
+        "uiTheme": "vs-dark",
+        "path": "./themes/night-city.json"
+      },
+      {
+        "label": "REZE \u00b7 Electric Orchid",
+        "uiTheme": "vs-dark",
+        "path": "./themes/electric-orchid.json"
+      },
+      {
+        "label": "REZE \u00b7 Terminal Green",
+        "uiTheme": "vs-dark",
+        "path": "./themes/terminal-green.json"
+      },
+      {
+        "label": "REZE \u00b7 Sepia Paper",
+        "uiTheme": "vs",
+        "path": "./themes/sepia-paper.json"
+      },
+      {
+        "label": "REZE \u00b7 Amber CRT",
+        "uiTheme": "vs-dark",
+        "path": "./themes/amber-crt.json"
+      },
+      {
+        "label": "REZE \u00b7 Retro Macintosh",
+        "uiTheme": "vs",
+        "path": "./themes/retro-macintosh.json"
+      },
+      {
+        "label": "REZE \u00b7 Faded Film",
+        "uiTheme": "vs-dark",
+        "path": "./themes/faded-film.json"
+      },
+      {
+        "label": "REZE \u00b7 Obsidian",
+        "uiTheme": "vs-dark",
+        "path": "./themes/obsidian.json"
+      },
+      {
+        "label": "REZE \u00b7 Graphite",
+        "uiTheme": "vs-dark",
+        "path": "./themes/graphite.json"
+      },
+      {
+        "label": "REZE \u00b7 Midnight Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-blue.json"
+      },
+      {
+        "label": "REZE \u00b7 Forest",
+        "uiTheme": "vs-dark",
+        "path": "./themes/forest.json"
+      },
+      {
+        "label": "REZE \u00b7 Porcelain",
+        "uiTheme": "vs",
+        "path": "./themes/porcelain.json"
+      },
+      {
+        "label": "REZE \u00b7 Warm Sand",
+        "uiTheme": "vs",
+        "path": "./themes/warm-sand.json"
+      },
+      {
+        "label": "REZE \u00b7 Soft Lavender",
+        "uiTheme": "vs",
+        "path": "./themes/soft-lavender.json"
+      },
+      {
+        "label": "REZE \u00b7 Mint",
+        "uiTheme": "vs",
+        "path": "./themes/mint.json"
+      },
+      {
+        "label": "REZE \u00b7 Dracula Inspired",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dracula-inspired.json"
+      },
+      {
+        "label": "REZE \u00b7 Nord Inspired",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nord-inspired.json"
+      },
+      {
+        "label": "REZE \u00b7 Catppuccin Inspired",
+        "uiTheme": "vs-dark",
+        "path": "./themes/catppuccin-inspired.json"
+      },
+      {
+        "label": "REZE \u00b7 Solarized Inspired",
+        "uiTheme": "vs-dark",
+        "path": "./themes/solarized-inspired.json"
+      }
+    ]
+  }
+}

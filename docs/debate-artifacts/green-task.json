@@ -1,0 +1,21 @@
+{
+  "taskId": "node:delegated-task:command%3Amcp%3A414d1e0b-27c4-4756-b4a4-0c585046ada3%3Adelegate-task%3Aforge-debate-green-r1-20261116",
+  "childThreadId": "thread:delegated-task:command%3Amcp%3A414d1e0b-27c4-4756-b4a4-0c585046ada3%3Adelegate-task%3Aforge-debate-green-r1-20261116",
+  "childRunId": "run:thread:thread%3Adelegated-task%3Acommand%253Amcp%253A414d1e0b-27c4-4756-b4a4-0c585046ada3%253Adelegate-task%253Aforge-debate-green-r1-20261116:ordinal:1",
+  "childNodeId": "node:delegated-task:command%3Amcp%3A414d1e0b-27c4-4756-b4a4-0c585046ada3%3Adelegate-task%3Aforge-debate-green-r1-20261116",
+  "status": "running",
+  "workState": "working",
+  "hasPendingChildRuns": false,
+  "latestTerminalRunId": null,
+  "latestTerminalStatus": null,
+  "latestTerminalSummary": null,
+  "latestTerminalResultContextTransferId": null,
+  "providerInstanceId": "codex",
+  "model": "gpt-6.1-terra",
+  "options": [],
+  "summary": null,
+  "resultContextTransferId": null,
+  "hasPendingQuestion": false,
+  "pendingApproval": null,
+  "waitTimedOut": false
+}
